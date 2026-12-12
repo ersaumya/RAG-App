@@ -30,3 +30,21 @@ RAG =Retrieve, Augment, Generate
 3. The semantic ranker re-rank the top result
 4. Grounded prompt with numbered sources
 5. Stream the answer with citations
+
+# Azure setup
+
+Resourse--------Name
+-------------------------
+Resource group = rg-ragapp
+Microsoft Foundry = foundry-ragapp(swedencentral region)
+Default project = proj-default
+
+EndPoint= https://foundry-ragapp.openai.azure.com/
+
+## Model Deployment
+
+Deployment Name | Used for
+
+gpt-4.1-mini | chart,query rewriting,tool calling,text-image
+text-embedding-3-small | converts text into numerical vectors
+gpt-image-1-mini | image generation
