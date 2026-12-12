@@ -33,34 +33,34 @@ RAG =Retrieve, Augment, Generate
 
 # Azure setup
 
-Resourse | Name
-----------------
-Resource group | rg-ragapp
-Microsoft Foundry | foundry-ragapp(swedencentral region)
-Default project | proj-default
+| Resourse | Name |
+|---|---|
+| Resource group | rg-ragapp |
+| Microsoft Foundry | foundry-ragapp(swedencentral region) |
+| Default project | proj-default |
 
 EndPoint= https://foundry-ragapp.openai.azure.com/
 
 ## Model Deployment
 
-Deployment Name | Used for
----------------------------
-gpt-4.1-mini | chart,query rewriting,tool calling,text-image
-text-embedding-3-small | converts text into numerical vectors
-gpt-image-1-mini | image generation
+| Deployment Name | Used for |
+|---|---|
+| gpt-4.1-mini | chart,query rewriting,tool calling,text-image |
+| text-embedding-3-small | converts text into numerical vectors |
+| gpt-image-1-mini | image generation |
 
 ## Azure AI Search
 
-Settings | Value
------------------
-Services | search-ragapp(free tier)
-EndPoint | https://search-ragapp.search.windows.net
-Indexes | created by .Net code
+| Settings | Value |
+|---|---|
+| Services | search-ragapp(free tier) |
+| EndPoint | https://search-ragapp.search.windows.net |
+| Indexes | created by .Net code |
 
 ## Azure Blob Storage
 
-Settings | Value
------------------
-Storage account| stragapp(Standard,LRS)
-Containers | document,images,generated(create by code)
-Soft delete | on,7 days(the indexer use it to detect deleted files)
+| Settings | Value |
+|---|---|
+| Storage account | stragapp(Standard,LRS) |
+| Containers | document,images,generated(create by code) |
+| Soft delete | on,7 days(the indexer use it to detect deleted files) |
