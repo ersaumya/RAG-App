@@ -6,6 +6,7 @@ public sealed partial class SearchIndexes
 {
     private const string VectorProfile = "vector-profile";
     private const string Vectorizer = "foundry-vectorizer";
+
     public const string SemanticConfigName = "default-semantic";
 
     /// <summary>The knowledge index: one search document per chunk.</summary>
@@ -35,6 +36,7 @@ public sealed partial class SearchIndexes
             Vectorizers = { new AzureOpenAIVectorizer(Vectorizer) { Parameters = EmbeddingParameters() } },
             Profiles = { new VectorSearchProfile(VectorProfile, "hnsw") { VectorizerName = Vectorizer } },
         },
+
         // The semantic ranker re-orders the best results with a language model.
         SemanticSearch = new SemanticSearch
         {

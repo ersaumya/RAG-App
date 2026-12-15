@@ -12,7 +12,7 @@ public sealed class ChatController(RagAgents agents) : ControllerBase
 	[HttpPost]
 	public async Task<Models.ChatResponse> Chat(ChatRequest request, CancellationToken ct)
 	{
-		var response = await agents.General.RunAsync(request.message);
+		var response = await agents.General.RunAsync(request.Message);
 		return new RagApi.Models.ChatResponse(response.Text);
 	}
 

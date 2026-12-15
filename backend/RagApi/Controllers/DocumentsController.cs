@@ -22,6 +22,7 @@ public sealed class DocumentsController(KnowledgeBaseService knowledgeBase, Blob
         return results;
     }
 
+
     // The original file, so a client can open it.
     [HttpGet("{fileName}")]
     public async Task<IActionResult> Download(string fileName, CancellationToken ct)
