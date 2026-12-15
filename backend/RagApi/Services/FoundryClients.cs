@@ -3,6 +3,8 @@ using Microsoft.Extensions.Options;
 using OpenAI;
 using OpenAI.Chat;
 using RagApi.Options;
+using OpenAI.Embeddings;
+using OpenAI.Images;
 
 namespace RagApi.Services;
 
@@ -25,8 +27,9 @@ public sealed class FoundryClients
         _client = new OpenAIClient(new ApiKeyCredential(_options.ApiKey), new OpenAIClientOptions { Endpoint = endpoint });
     }
 
-    public ChatClient ChatClient()
-    {
-        return _client.GetChatClient(_options.ChatDeployment);
-    }
+    public ChatClient ChatClient => _client.GetChatClient(_options.ChatDeployment);
+
+    public EmbeddingClient EmbeddingClient => _client.GetEmbeddingClient(_options.EmbeddingDeployment);
+    public ImageClient ImageClient => _client.GetImageClient(_options.ImageDeployment);
+
 }

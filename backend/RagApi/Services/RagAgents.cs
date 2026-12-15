@@ -34,9 +34,9 @@ public sealed class RagAgents
 	public AIAgent Rewriter { get; }
 	public RagAgents(FoundryClients clients)
 	{
-		General = clients.ChatClient().AsAIAgent(instructions: GeneralInstruction, name: "GeneralAssistance");
-		Grounded = clients.ChatClient().AsAIAgent(instructions: GroundedInstructions, name: "GroundedAssistant");
-		Rewriter = clients.ChatClient().AsAIAgent(instructions: RewriterInstructions, name: "QuestionRewriter");
+		General = clients.ChatClient.AsAIAgent(instructions: GeneralInstruction, name: "GeneralAssistance");
+		Grounded = clients.ChatClient.AsAIAgent(instructions: GroundedInstructions, name: "GroundedAssistant");
+		Rewriter = clients.ChatClient.AsAIAgent(instructions: RewriterInstructions, name: "QuestionRewriter");
 	}
 
 }
