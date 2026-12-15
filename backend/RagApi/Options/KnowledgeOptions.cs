@@ -8,12 +8,8 @@ public sealed class SearchServiceOptions
     public string Endpoint { get; set; } = "";
     public string ApiKey { get; set; } = "";
 
-    public bool IsConfigured()
-    {
-        return !string.IsNullOrWhiteSpace(Endpoint)
-        && !string.IsNullOrWhiteSpace(ApiKey)
-        && !ApiKey.StartsWith('<');
-    }
+    public bool IsConfigured =>
+         !string.IsNullOrWhiteSpace(Endpoint) && !string.IsNullOrWhiteSpace(ApiKey) && !ApiKey.StartsWith('<');
 }
 
 /// <summary> Azure Blob Storage:the source of truth for every document<summary>
@@ -24,11 +20,8 @@ public sealed class StorageOptions
     public string ConnectionString { get; set; } = "";
     public string DocumentsContainer { get; set; } = "documents";
 
-    public bool IsConfigured()
-    {
-        return !string.IsNullOrWhiteSpace(ConnectionString)
-        && !ConnectionString.StartsWith('<');
-    }
+    public bool IsConfigured =>
+       !string.IsNullOrWhiteSpace(ConnectionString) && !ConnectionString.StartsWith('<');
 }
 
 /// <summary> Chunking,done by the splitting skill in the indexer.<summary>

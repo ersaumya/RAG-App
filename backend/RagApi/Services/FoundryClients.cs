@@ -18,7 +18,7 @@ public sealed class FoundryClients
     public FoundryClients(IOptions<FoundryOptions> options)
     {
         _options = options.Value;
-        if (!_options.IsConfigured())
+        if (!_options.IsConfigured)
         {
             throw new InvalidOperationException("Set Azure Foundry:End Point and Azure Foundry: Api key(user secret) ");
         }

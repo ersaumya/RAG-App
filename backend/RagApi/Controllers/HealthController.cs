@@ -15,7 +15,7 @@ public sealed class HealthController(IOptions<FoundryOptions> foundry) : Control
             status = "ok",
             foundry = new
             {
-                configured = foundry.Value.IsConfigured(),
+                configured = foundry.Value.IsConfigured,
                 foundry.Value.ChatDeployment
             }
         });

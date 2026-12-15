@@ -14,12 +14,8 @@ public sealed class FoundryOptions
     public string ImageDeployment { get; set; } = "gpt-image-1-mini";
 
 
-    public bool IsConfigured()
-    {
-        return !string.IsNullOrWhiteSpace(Endpoint)
-        && !string.IsNullOrWhiteSpace(ApiKey)
-        && !ApiKey.StartsWith('<');
-    }
+    public bool IsConfigured =>
+         !string.IsNullOrWhiteSpace(Endpoint) && !string.IsNullOrWhiteSpace(ApiKey) && !ApiKey.StartsWith('<');
 
 
 }
