@@ -2,6 +2,9 @@
 
 An enterprise rag application
 
+<img width="1279" height="677" alt="image" src="https://github.com/user-attachments/assets/edf621cc-de2e-4c4a-95b7-3db6c595ccad" />
+
+
 ## Tech Stack
 
 - .Net 10 Web Api
