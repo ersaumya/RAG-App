@@ -3,6 +3,7 @@
 An enterprise rag application
 
 <img width="1279" height="677" alt="image" src="https://github.com/user-attachments/assets/edf621cc-de2e-4c4a-95b7-3db6c595ccad" />
+<img width="1280" height="680" alt="image" src="https://github.com/user-attachments/assets/396d8a11-ff9b-426a-b6bb-97eb24f8ed16" />
 
 
 ## Tech Stack
